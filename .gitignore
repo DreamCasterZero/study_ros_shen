@@ -1,0 +1,7 @@
+.vscode/
+*.db
+*.db-shm
+*.db-wal
+/build
+/install
+/log

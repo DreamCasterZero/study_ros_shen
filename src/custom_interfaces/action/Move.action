@@ -1,0 +1,5 @@
+float64 distance
+---
+float64 actual_distance
+---
+float64 current_distance
